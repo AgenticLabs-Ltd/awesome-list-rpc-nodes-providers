@@ -53,6 +53,7 @@ most of the Networks such as Ethereum, BSC, Polygon, Gnosis, Fantom, Avalanche, 
 - [Base](#base)
 - [Scroll](#scroll)
 - [Kava](#kava)
+- [HyperEVM (Hyperliquid)](#hyperevm-hyperliquid)
 - [Contributors](#contributors)
 
 
@@ -81,23 +82,23 @@ Checkout: [etherspot.io](https://etherspot.io/)
 
 ### GetBlock
 
-GetBlock is the blockchain RPC provider that employs a ‘pay per use’ model: its requests have no ‘expiration date’ so that users only pay for the resources they actually use. It supports more than 50 multiple blockchains. GetBlock guarantees the highest rate limit in free tariff, 60 RPS.  Web3 developers can set up an account and get an endpoint 
+GetBlock is the blockchain RPC provider that employs a ‘pay per use’ model: its requests have no ‘expiration date’ so that users only pay for the resources they actually use. It supports more than 50 multiple blockchains. GetBlock guarantees the highest rate limit in free tariff, 60 RPS.  Web3 developers can set up an account and get an endpoint
 
 
 
 GetBlock currently supports RPC access to Ethereum, Solana, Avalanche, Polygon, Fantom, Optimism,
-BSC, Gnosis, Algorand and other blockchains (more than 50 blockchains). 
+BSC, Gnosis, Algorand and other blockchains (more than 50 blockchains).
 You can see the list of supported chains [here](https://getblock.io/nodes/).
 
 Checkout: [https://getblock.io/](https://getblock.io/)
 
-### Infura 
+### Infura
 
-Infura helps you build multichain applications by providing reliable and consistent RPC access to 10+ blockchain networks, including Ethereum, Polygon, Avalanche, NEAR, StarkNet, Optimism, and Arbitrum. You can see all the chains Infura supports on the [Networks page](https://www.infura.io/networks). 
+Infura helps you build multichain applications by providing reliable and consistent RPC access to 10+ blockchain networks, including Ethereum, Polygon, Avalanche, NEAR, StarkNet, Optimism, and Arbitrum. You can see all the chains Infura supports on the [Networks page](https://www.infura.io/networks).
 
-Besides providing easy-to-integrate and scalable blockchain APIs, Infura empowers developers to “buidl” great dapps with value-add features like dedicated IPFS gateways, Infura [NFT API + SDK](https://www.infura.io/platform/nft-api), and [free archival data access](https://www.infura.io/solutions/archive-access). 
+Besides providing easy-to-integrate and scalable blockchain APIs, Infura empowers developers to “buidl” great dapps with value-add features like dedicated IPFS gateways, Infura [NFT API + SDK](https://www.infura.io/platform/nft-api), and [free archival data access](https://www.infura.io/solutions/archive-access).
 
-[Sign up for a free Infura account](https://app.infura.io/register) to get started. 
+[Sign up for a free Infura account](https://app.infura.io/register) to get started.
 
 
 ## Account Abstraction RPC Providers
@@ -557,7 +558,7 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 
 - [https://nova.arbitrum.io/rpc](https://nova.arbitrum.io/rpc)
 - [https://arbitrum-nova.drpc.org](https://arbitrum-nova.drpc.org)
-- 
+-
 
 ## Celo
 
@@ -791,7 +792,7 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 **Public Endpoints:**
 
 - [https://evm.cronos.org](https://evm.cronos.org)
-- [https://cronos.drpc.org](https://cronos.drpc.org) 
+- [https://cronos.drpc.org](https://cronos.drpc.org)
 
 ## Aptos
 
@@ -843,6 +844,15 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 
 **Public Endpoints:**
 - [https://chainstack.com/labs/#kava](https://chainstack.com/labs/#kava)
+
+## HyperEVM (Hyperliquid)
+
+**Providers:**
+
+1. JENSEN HyperEVM RPC - [https://jensen.meme/rpc](https://jensen.meme/rpc)
+
+**Public Endpoints:**
+- [https://rpc.hyperliquid.xyz/evm](https://rpc.hyperliquid.xyz/evm)
 
 ## Contributors
 
